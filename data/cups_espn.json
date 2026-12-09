@@ -1,5 +1,159 @@
 {
 "2026": {
+"401915284": {
+"away": "Slavia Prague",
+"comp": "UCL",
+"date": "2026-12-08",
+"home": "Bayern Munich",
+"v": [
+3,
+5,
+23,
+7,
+9,
+5,
+13,
+1,
+6,
+2,
+0,
+0,
+null,
+null
+]
+},
+"401915285": {
+"away": "Manchester City",
+"comp": "UCL",
+"date": "2026-12-08",
+"home": "Barcelona",
+"v": [
+2,
+1,
+16,
+8,
+6,
+6,
+5,
+4,
+14,
+18,
+0,
+2,
+null,
+null
+]
+},
+"401915286": {
+"away": "Paris Saint-Germain",
+"comp": "UCL",
+"date": "2026-12-08",
+"home": "Aston Villa",
+"v": [
+1,
+1,
+20,
+13,
+7,
+1,
+7,
+5,
+10,
+10,
+2,
+2,
+null,
+null
+]
+},
+"401915287": {
+"away": "Club Brugge",
+"comp": "UCL",
+"date": "2026-12-08",
+"home": "Napoli",
+"v": [
+2,
+1,
+18,
+19,
+7,
+7,
+4,
+6,
+9,
+7,
+3,
+3,
+null,
+null
+]
+},
+"401915288": {
+"away": "Sporting CP",
+"comp": "UCL",
+"date": "2026-12-08",
+"home": "AS Roma",
+"v": [
+0,
+0,
+13,
+13,
+3,
+4,
+6,
+4,
+21,
+15,
+4,
+5,
+null,
+null
+]
+},
+"401915289": {
+"away": "Galatasaray",
+"comp": "UCL",
+"date": "2026-12-08",
+"home": "AEK Athens",
+"v": [
+3,
+3,
+14,
+23,
+5,
+6,
+5,
+5,
+9,
+14,
+3,
+5,
+null,
+null
+]
+},
+"401915290": {
+"away": "Feyenoord Rotterdam",
+"comp": "UCL",
+"date": "2026-12-08",
+"home": "Viking FK",
+"v": [
+3,
+2,
+22,
+21,
+8,
+6,
+4,
+5,
+15,
+14,
+1,
+3,
+null,
+null
+]
+},
 "401915291": {
 "away": "Viking FK",
 "comp": "UCL",
@@ -501,6 +655,50 @@ null
 13,
 12,
 1,
+1,
+null,
+null
+]
+},
+"401915371": {
+"away": "RB Leipzig",
+"comp": "UCL",
+"date": "2026-12-08",
+"home": "Manchester United",
+"v": [
+1,
+1,
+8,
+28,
+5,
+7,
+2,
+5,
+17,
+16,
+2,
+3,
+null,
+null
+]
+},
+"401915372": {
+"away": "Sabah FK",
+"comp": "UCL",
+"date": "2026-12-08",
+"home": "Villarreal",
+"v": [
+4,
+2,
+25,
+14,
+10,
+6,
+7,
+3,
+12,
+11,
+3,
 1,
 null,
 null
@@ -5544,7 +5742,7 @@ null,
 null
 ]
 },
-"_aktualizacja": "2026-12-08 17:08 UTC",
+"_aktualizacja": "2026-12-09 19:24 UTC",
 "_dni": {
 "UCL": [
 "20260901",
@@ -5643,7 +5841,8 @@ null
 "20261203",
 "20261204",
 "20261205",
-"20261206"
+"20261206",
+"20261207"
 ],
 "UECL": [
 "20260901",
@@ -5742,7 +5941,8 @@ null
 "20261203",
 "20261204",
 "20261205",
-"20261206"
+"20261206",
+"20261207"
 ],
 "UEL": [
 "20260901",
@@ -5841,16 +6041,17 @@ null
 "20261203",
 "20261204",
 "20261205",
-"20261206"
+"20261206",
+"20261207"
 ]
 },
 "_status": {
 "UCL": {
 "bez_statystyk": 0,
 "dni_sprawdzone": 3,
-"nowe": 0,
-"zakonczone": 0,
-"znalezione": 9
+"nowe": 9,
+"zakonczone": 9,
+"znalezione": 18
 },
 "UECL": {
 "bez_statystyk": 0,
@@ -5865,7 +6066,37 @@ null
 "nowe": 0,
 "zakonczone": 0,
 "znalezione": 0
-}
+},
+"_nazwy_statystyk": [
+"accurateCrosses",
+"accurateLongBalls",
+"accuratePasses",
+"blockedShots",
+"crossPct",
+"effectiveClearance",
+"effectiveTackles",
+"foulsCommitted",
+"interceptions",
+"longballPct",
+"offsides",
+"passPct",
+"penaltyKickGoals",
+"penaltyKickShots",
+"possessionPct",
+"redCards",
+"saves",
+"shotPct",
+"shotsOnTarget",
+"tacklePct",
+"totalClearance",
+"totalCrosses",
+"totalLongBalls",
+"totalPasses",
+"totalShots",
+"totalTackles",
+"wonCorners",
+"yellowCards"
+]
 }
 }
 }
