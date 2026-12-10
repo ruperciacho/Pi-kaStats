@@ -1,5 +1,71 @@
 {
 "2026": {
+"401915281": {
+"away": "Fenerbahce",
+"comp": "UCL",
+"date": "2026-12-09",
+"home": "LASK Linz",
+"v": [
+2,
+2,
+16,
+23,
+6,
+5,
+2,
+6,
+15,
+8,
+3,
+2,
+null,
+null
+]
+},
+"401915282": {
+"away": "Shakhtar Donetsk",
+"comp": "UCL",
+"date": "2026-12-09",
+"home": "Slovan Bratislava",
+"v": [
+0,
+3,
+8,
+20,
+1,
+7,
+3,
+4,
+9,
+11,
+0,
+1,
+null,
+null
+]
+},
+"401915283": {
+"away": "Como",
+"comp": "UCL",
+"date": "2026-12-09",
+"home": "Real Betis",
+"v": [
+0,
+0,
+10,
+14,
+0,
+3,
+6,
+5,
+14,
+19,
+4,
+3,
+null,
+null
+]
+},
 "401915284": {
 "away": "Slavia Prague",
 "comp": "UCL",
@@ -655,6 +721,138 @@ null
 13,
 12,
 1,
+1,
+null,
+null
+]
+},
+"401915365": {
+"away": "Lille",
+"comp": "UCL",
+"date": "2026-12-09",
+"home": "VfB Stuttgart",
+"v": [
+0,
+1,
+12,
+13,
+0,
+5,
+9,
+3,
+17,
+11,
+2,
+3,
+null,
+null
+]
+},
+"401915366": {
+"away": "Atlético Madrid",
+"comp": "UCL",
+"date": "2026-12-09",
+"home": "PSV Eindhoven",
+"v": [
+1,
+1,
+9,
+15,
+2,
+5,
+3,
+4,
+16,
+12,
+3,
+2,
+null,
+null
+]
+},
+"401915367": {
+"away": "Real Madrid",
+"comp": "UCL",
+"date": "2026-12-09",
+"home": "Arsenal",
+"v": [
+2,
+4,
+17,
+11,
+3,
+6,
+9,
+4,
+14,
+4,
+3,
+2,
+null,
+null
+]
+},
+"401915368": {
+"away": "Internazionale",
+"comp": "UCL",
+"date": "2026-12-09",
+"home": "Borussia Dortmund",
+"v": [
+2,
+1,
+9,
+11,
+5,
+4,
+4,
+6,
+11,
+9,
+1,
+3,
+null,
+null
+]
+},
+"401915369": {
+"away": "FC Porto",
+"comp": "UCL",
+"date": "2026-12-09",
+"home": "Liverpool",
+"v": [
+1,
+2,
+21,
+14,
+7,
+3,
+8,
+3,
+16,
+9,
+3,
+4,
+null,
+null
+]
+},
+"401915370": {
+"away": "Bodo/Glimt",
+"comp": "UCL",
+"date": "2026-12-09",
+"home": "Lens",
+"v": [
+4,
+0,
+14,
+12,
+7,
+2,
+3,
+6,
+9,
+13,
+0,
 1,
 null,
 null
@@ -2178,6 +2376,182 @@ null,
 null
 ]
 },
+"401915487": {
+"away": "Olympiacos",
+"comp": "UEL",
+"date": "2026-12-10",
+"home": "NK Celje",
+"v": [
+1,
+1,
+6,
+28,
+3,
+9,
+1,
+7,
+9,
+15,
+2,
+3,
+null,
+null
+]
+},
+"401915494": {
+"away": "SK Sturm Graz",
+"comp": "UEL",
+"date": "2026-12-10",
+"home": "AZ Alkmaar",
+"v": [
+1,
+0,
+20,
+11,
+7,
+4,
+10,
+4,
+12,
+11,
+3,
+3,
+null,
+null
+]
+},
+"401915495": {
+"away": "Celta Vigo",
+"comp": "UEL",
+"date": "2026-12-10",
+"home": "Marseille",
+"v": [
+1,
+1,
+13,
+9,
+5,
+5,
+3,
+3,
+9,
+13,
+2,
+0,
+null,
+null
+]
+},
+"401915496": {
+"away": "Crystal Palace",
+"comp": "UEL",
+"date": "2026-12-10",
+"home": "Jagiellonia Bialystok",
+"v": [
+2,
+2,
+9,
+9,
+2,
+3,
+3,
+2,
+10,
+9,
+1,
+1,
+null,
+null
+]
+},
+"401915497": {
+"away": "Dinamo Zagreb",
+"comp": "UEL",
+"date": "2026-12-10",
+"home": "Stade Rennais",
+"v": [
+2,
+1,
+21,
+15,
+8,
+6,
+5,
+4,
+15,
+14,
+3,
+4,
+null,
+null
+]
+},
+"401915498": {
+"away": "Celtic",
+"comp": "UEL",
+"date": "2026-12-10",
+"home": "Omonia Nicosia",
+"v": [
+2,
+3,
+20,
+18,
+8,
+8,
+6,
+7,
+4,
+11,
+1,
+1,
+null,
+null
+]
+},
+"401915499": {
+"away": "Juventus",
+"comp": "UEL",
+"date": "2026-12-10",
+"home": "Hapoel Be'er",
+"v": [
+1,
+5,
+9,
+24,
+1,
+13,
+6,
+4,
+11,
+8,
+1,
+0,
+null,
+null
+]
+},
+"401915500": {
+"away": "NEC Nijmegen",
+"comp": "UEL",
+"date": "2026-12-10",
+"home": "Ararat-Armenia",
+"v": [
+2,
+3,
+8,
+17,
+6,
+7,
+3,
+3,
+14,
+21,
+2,
+2,
+null,
+null
+]
+},
 "401915501": {
 "away": "Lillestrom",
 "comp": "UEL",
@@ -2350,6 +2724,28 @@ null
 14,
 2,
 3,
+null,
+null
+]
+},
+"401915511": {
+"away": "TSG Hoffenheim",
+"comp": "UEL",
+"date": "2026-12-10",
+"home": "Anderlecht",
+"v": [
+1,
+4,
+12,
+25,
+2,
+15,
+5,
+7,
+8,
+12,
+0,
+1,
 null,
 null
 ]
@@ -4158,6 +4554,116 @@ null,
 null
 ]
 },
+"401915733": {
+"away": "Panathinaikos",
+"comp": "UECL",
+"date": "2026-12-10",
+"home": "SC Freiburg",
+"v": [
+2,
+1,
+10,
+13,
+3,
+2,
+1,
+4,
+12,
+12,
+2,
+2,
+null,
+null
+]
+},
+"401915734": {
+"away": "Atalanta",
+"comp": "UECL",
+"date": "2026-12-10",
+"home": "Riga FC",
+"v": [
+1,
+6,
+18,
+18,
+6,
+10,
+3,
+5,
+17,
+6,
+1,
+1,
+null,
+null
+]
+},
+"401915735": {
+"away": "CSKA Sofia",
+"comp": "UECL",
+"date": "2026-12-10",
+"home": "KuPS Kuopio",
+"v": [
+0,
+1,
+7,
+20,
+2,
+5,
+2,
+8,
+11,
+18,
+2,
+5,
+null,
+null
+]
+},
+"401915736": {
+"away": "Inter D'Escaldes",
+"comp": "UECL",
+"date": "2026-12-10",
+"home": "Getafe",
+"v": [
+4,
+1,
+40,
+9,
+17,
+4,
+8,
+3,
+14,
+12,
+1,
+1,
+null,
+null
+]
+},
+"401915737": {
+"away": "Universitatea Craiova",
+"comp": "UECL",
+"date": "2026-12-10",
+"home": "Kairat Almaty",
+"v": [
+0,
+3,
+13,
+10,
+0,
+3,
+4,
+3,
+8,
+17,
+0,
+1,
+null,
+null
+]
+},
 "401915738": {
 "away": "F.C. København",
 "comp": "UECL",
@@ -4396,6 +4902,116 @@ null
 11,
 2,
 4,
+null,
+null
+]
+},
+"401915796": {
+"away": "Jablonec",
+"comp": "UECL",
+"date": "2026-12-10",
+"home": "Trabzonspor",
+"v": [
+2,
+0,
+21,
+10,
+10,
+2,
+10,
+3,
+9,
+10,
+0,
+2,
+null,
+null
+]
+},
+"401915797": {
+"away": "Braga",
+"comp": "UECL",
+"date": "2026-12-10",
+"home": "SK Brann",
+"v": [
+1,
+0,
+7,
+10,
+1,
+3,
+3,
+9,
+12,
+18,
+2,
+1,
+null,
+null
+]
+},
+"401915798": {
+"away": "FC Midtjylland",
+"comp": "UECL",
+"date": "2026-12-10",
+"home": "Lincoln Red Imps",
+"v": [
+0,
+4,
+6,
+19,
+1,
+9,
+1,
+8,
+9,
+20,
+0,
+3,
+null,
+null
+]
+},
+"401915799": {
+"away": "Red Star Belgrade",
+"comp": "UECL",
+"date": "2026-12-10",
+"home": "Iberia 1999",
+"v": [
+0,
+1,
+6,
+25,
+0,
+8,
+1,
+8,
+9,
+17,
+3,
+4,
+null,
+null
+]
+},
+"401915800": {
+"away": "FC Lugano",
+"comp": "UECL",
+"date": "2026-12-10",
+"home": "F.C. København",
+"v": [
+1,
+1,
+17,
+10,
+6,
+3,
+4,
+3,
+14,
+11,
+0,
+1,
 null,
 null
 ]
@@ -5742,7 +6358,7 @@ null,
 null
 ]
 },
-"_aktualizacja": "2026-12-09 19:24 UTC",
+"_aktualizacja": "2026-12-10 21:18 UTC",
 "_dni": {
 "UCL": [
 "20260901",
@@ -5842,7 +6458,8 @@ null
 "20261204",
 "20261205",
 "20261206",
-"20261207"
+"20261207",
+"20261208"
 ],
 "UECL": [
 "20260901",
@@ -5942,7 +6559,8 @@ null
 "20261204",
 "20261205",
 "20261206",
-"20261207"
+"20261207",
+"20261208"
 ],
 "UEL": [
 "20260901",
@@ -6042,7 +6660,8 @@ null
 "20261204",
 "20261205",
 "20261206",
-"20261207"
+"20261207",
+"20261208"
 ]
 },
 "_status": {
@@ -6050,22 +6669,22 @@ null
 "bez_statystyk": 0,
 "dni_sprawdzone": 3,
 "nowe": 9,
-"zakonczone": 9,
+"zakonczone": 18,
 "znalezione": 18
 },
 "UECL": {
 "bez_statystyk": 0,
 "dni_sprawdzone": 3,
-"nowe": 0,
-"zakonczone": 0,
-"znalezione": 0
+"nowe": 10,
+"zakonczone": 10,
+"znalezione": 18
 },
 "UEL": {
 "bez_statystyk": 0,
 "dni_sprawdzone": 3,
-"nowe": 0,
-"zakonczone": 0,
-"znalezione": 0
+"nowe": 9,
+"zakonczone": 9,
+"znalezione": 18
 },
 "_nazwy_statystyk": [
 "accurateCrosses",
