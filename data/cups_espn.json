@@ -4752,6 +4752,336 @@ null,
 null
 ]
 },
+"401915613": {
+"away": "F.C. København",
+"comp": "UECL",
+"date": "2026-12-17",
+"home": "Universitatea Craiova",
+"v": [
+0,
+3,
+12,
+10,
+0,
+5,
+3,
+3,
+14,
+13,
+3,
+2,
+null,
+null
+]
+},
+"401915614": {
+"away": "Egnatia",
+"comp": "UECL",
+"date": "2026-12-17",
+"home": "Braga",
+"v": [
+4,
+2,
+23,
+10,
+9,
+4,
+7,
+4,
+10,
+10,
+3,
+1,
+null,
+null
+]
+},
+"401915615": {
+"away": "FC Thun",
+"comp": "UECL",
+"date": "2026-12-17",
+"home": "CSKA Sofia",
+"v": [
+4,
+1,
+16,
+11,
+10,
+2,
+5,
+5,
+5,
+16,
+1,
+2,
+null,
+null
+]
+},
+"401915616": {
+"away": "Brighton & Hove Albion",
+"comp": "UECL",
+"date": "2026-12-17",
+"home": "Panathinaikos",
+"v": [
+1,
+1,
+19,
+19,
+4,
+4,
+6,
+6,
+11,
+21,
+2,
+2,
+null,
+null
+]
+},
+"401915617": {
+"away": "Heart of Midlothian",
+"comp": "UECL",
+"date": "2026-12-17",
+"home": "Pafos",
+"v": [
+0,
+2,
+16,
+23,
+2,
+9,
+4,
+5,
+15,
+18,
+3,
+3,
+null,
+null
+]
+},
+"401915618": {
+"away": "SK Brann",
+"comp": "UECL",
+"date": "2026-12-17",
+"home": "KAA Gent",
+"v": [
+2,
+0,
+22,
+12,
+9,
+5,
+6,
+6,
+9,
+10,
+3,
+4,
+null,
+null
+]
+},
+"401915619": {
+"away": "AGF",
+"comp": "UECL",
+"date": "2026-12-17",
+"home": "Inter D'Escaldes",
+"v": [
+0,
+0,
+10,
+17,
+5,
+5,
+1,
+6,
+8,
+11,
+0,
+2,
+null,
+null
+]
+},
+"401915620": {
+"away": "SC Freiburg",
+"comp": "UECL",
+"date": "2026-12-17",
+"home": "Kauno Zalgiris",
+"v": [
+0,
+3,
+6,
+10,
+1,
+3,
+2,
+7,
+10,
+11,
+1,
+1,
+null,
+null
+]
+},
+"401915621": {
+"away": "Iberia 1999",
+"comp": "UECL",
+"date": "2026-12-17",
+"home": "Jablonec",
+"v": [
+1,
+0,
+12,
+8,
+5,
+1,
+9,
+3,
+12,
+12,
+2,
+5,
+null,
+null
+]
+},
+"401915622": {
+"away": "Trabzonspor",
+"comp": "UECL",
+"date": "2026-12-17",
+"home": "Red Star Belgrade",
+"v": [
+2,
+1,
+21,
+10,
+6,
+2,
+4,
+2,
+10,
+12,
+1,
+1,
+null,
+null
+]
+},
+"401915623": {
+"away": "Riga FC",
+"comp": "UECL",
+"date": "2026-12-17",
+"home": "Borac Banja Luka",
+"v": [
+0,
+6,
+9,
+18,
+5,
+9,
+3,
+8,
+18,
+24,
+2,
+2,
+null,
+null
+]
+},
+"401915624": {
+"away": "Kairat Almaty",
+"comp": "UECL",
+"date": "2026-12-17",
+"home": "FC Twente",
+"v": [
+1,
+0,
+17,
+8,
+6,
+2,
+4,
+3,
+15,
+10,
+3,
+4,
+null,
+null
+]
+},
+"401915625": {
+"away": "Sint-Truidense",
+"comp": "UECL",
+"date": "2026-12-17",
+"home": "FC Lugano",
+"v": [
+2,
+0,
+16,
+13,
+6,
+4,
+8,
+4,
+11,
+15,
+6,
+3,
+null,
+null
+]
+},
+"401915626": {
+"away": "Mjällby AIF",
+"comp": "UECL",
+"date": "2026-12-17",
+"home": "Atalanta",
+"v": [
+4,
+0,
+25,
+4,
+10,
+1,
+8,
+3,
+11,
+6,
+1,
+1,
+null,
+null
+]
+},
+"401915627": {
+"away": "Lincoln Red Imps",
+"comp": "UECL",
+"date": "2026-12-17",
+"home": "AS Monaco",
+"v": [
+6,
+0,
+33,
+5,
+15,
+1,
+12,
+2,
+5,
+11,
+1,
+3,
+null,
+null
+]
+},
 "401915628": {
 "away": "Pafos",
 "comp": "UECL",
@@ -4814,6 +5144,72 @@ null
 13,
 3,
 3,
+null,
+null
+]
+},
+"401915729": {
+"away": "KuPS Kuopio",
+"comp": "UECL",
+"date": "2026-12-17",
+"home": "FC Nordsjælland",
+"v": [
+5,
+1,
+19,
+11,
+12,
+3,
+9,
+1,
+9,
+9,
+1,
+1,
+null,
+null
+]
+},
+"401915730": {
+"away": "Hajduk Split",
+"comp": "UECL",
+"date": "2026-12-17",
+"home": "FC Midtjylland",
+"v": [
+0,
+0,
+14,
+11,
+2,
+1,
+7,
+2,
+17,
+8,
+2,
+2,
+null,
+null
+]
+},
+"401915731": {
+"away": "Getafe",
+"comp": "UECL",
+"date": "2026-12-17",
+"home": "Ajax Amsterdam",
+"v": [
+1,
+2,
+13,
+30,
+6,
+9,
+2,
+6,
+9,
+13,
+2,
+5,
 null,
 null
 ]
@@ -6732,7 +7128,7 @@ null,
 null
 ]
 },
-"_aktualizacja": "2026-12-17 11:53 UTC",
+"_aktualizacja": "2026-12-18 11:36 UTC",
 "_dni": {
 "UCL": [
 "20260901",
@@ -6840,7 +7236,8 @@ null
 "20261212",
 "20261213",
 "20261214",
-"20261215"
+"20261215",
+"20261216"
 ],
 "UECL": [
 "20260901",
@@ -6948,7 +7345,8 @@ null
 "20261212",
 "20261213",
 "20261214",
-"20261215"
+"20261215",
+"20261216"
 ],
 "UEL": [
 "20260901",
@@ -7056,7 +7454,8 @@ null
 "20261212",
 "20261213",
 "20261214",
-"20261215"
+"20261215",
+"20261216"
 ]
 },
 "_status": {
@@ -7070,8 +7469,8 @@ null
 "UECL": {
 "bez_statystyk": 0,
 "dni_sprawdzone": 3,
-"nowe": 0,
-"zakonczone": 0,
+"nowe": 18,
+"zakonczone": 18,
 "znalezione": 18
 },
 "UEL": {
@@ -7080,7 +7479,37 @@ null
 "nowe": 0,
 "zakonczone": 0,
 "znalezione": 0
-}
+},
+"_nazwy_statystyk": [
+"accurateCrosses",
+"accurateLongBalls",
+"accuratePasses",
+"blockedShots",
+"crossPct",
+"effectiveClearance",
+"effectiveTackles",
+"foulsCommitted",
+"interceptions",
+"longballPct",
+"offsides",
+"passPct",
+"penaltyKickGoals",
+"penaltyKickShots",
+"possessionPct",
+"redCards",
+"saves",
+"shotPct",
+"shotsOnTarget",
+"tacklePct",
+"totalClearance",
+"totalCrosses",
+"totalLongBalls",
+"totalPasses",
+"totalShots",
+"totalTackles",
+"wonCorners",
+"yellowCards"
+]
 }
 }
 }
