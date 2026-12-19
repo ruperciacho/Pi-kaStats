@@ -7128,7 +7128,7 @@ null,
 null
 ]
 },
-"_aktualizacja": "2026-12-18 11:36 UTC",
+"_aktualizacja": "2026-12-19 10:58 UTC",
 "_dni": {
 "UCL": [
 "20260901",
@@ -7237,7 +7237,8 @@ null
 "20261213",
 "20261214",
 "20261215",
-"20261216"
+"20261216",
+"20261217"
 ],
 "UECL": [
 "20260901",
@@ -7346,7 +7347,8 @@ null
 "20261213",
 "20261214",
 "20261215",
-"20261216"
+"20261216",
+"20261217"
 ],
 "UEL": [
 "20260901",
@@ -7455,7 +7457,8 @@ null
 "20261213",
 "20261214",
 "20261215",
-"20261216"
+"20261216",
+"20261217"
 ]
 },
 "_status": {
@@ -7469,7 +7472,7 @@ null
 "UECL": {
 "bez_statystyk": 0,
 "dni_sprawdzone": 3,
-"nowe": 18,
+"nowe": 0,
 "zakonczone": 18,
 "znalezione": 18
 },
@@ -7479,37 +7482,7 @@ null
 "nowe": 0,
 "zakonczone": 0,
 "znalezione": 0
-},
-"_nazwy_statystyk": [
-"accurateCrosses",
-"accurateLongBalls",
-"accuratePasses",
-"blockedShots",
-"crossPct",
-"effectiveClearance",
-"effectiveTackles",
-"foulsCommitted",
-"interceptions",
-"longballPct",
-"offsides",
-"passPct",
-"penaltyKickGoals",
-"penaltyKickShots",
-"possessionPct",
-"redCards",
-"saves",
-"shotPct",
-"shotsOnTarget",
-"tacklePct",
-"totalClearance",
-"totalCrosses",
-"totalLongBalls",
-"totalPasses",
-"totalShots",
-"totalTackles",
-"wonCorners",
-"yellowCards"
-]
+}
 }
 }
 }
